@@ -146,6 +146,16 @@ letter of the rule (0.031).
   (REVEL and AlphaMissense 0.66, AlphaMissense and ESM1b 0.67). If labs steered labels along REVEL,
   ESM1b would partly move with them, so a differential recovers well under half of such a shift.
   This is a back-of-envelope argument, not something measured here.
+- **The control was endorsed part-way through the post window** (noted 2026-12-16, after the
+  analysis). ClinGen calibrated ESM1b itself for PP3/BP4 use, alongside AlphaMissense and VARITY
+  (Bergquist et al., *Genet Med* 2025, [DOI](https://doi.org/10.1016/j.gim.2025.101402); preprint
+  2024-09). Protocols 1 and 2 treat ESM1b as the non-endorsed control in windows that run to
+  2026-10. If any lab adopted it after that calibration, the control moves with the treated
+  predictor and the difference-in-differences attenuates toward zero. The size of this is unknown
+  and was not estimated: the direction is toward the null we report, so it weakens the null rather
+  than overturning it, but a clean replication would end the post window before 2024-09 or use a
+  predictor that has never been calibrated. ESM-2 zero-shot, which no guideline endorses, is the
+  better label-naive comparator for the benchmark work.
 - **The only positive-looking signal is not usable.** AlphaMissense minus ESM1b is 0.125 (0.060 to
   0.173) in the 2023H2 bin, but that bin holds 770 weighted pairs, and it covers labels that entered
   between April and September 2023 (bins are named by snapshot month: H1 is the January and April
